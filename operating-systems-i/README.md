@@ -44,3 +44,19 @@ All three scenarios passed.
 - While loops, conditional comparisons, and `break`
 - Arithmetic expansion, accumulators, and counters
 - Linux executable permissions and script execution
+
+### Terminal test evidence
+
+These screenshots are cropped from the original test runs to show the terminal output.
+
+**Scenario A — Basic budget**
+
+![Terminal showing three expenses and a remaining balance of 1150](scenario-a-basic.png)
+
+**Scenario B — No expenses**
+
+![Terminal showing zero expenses and a remaining balance of 2500](scenario-b-no-expenses.png)
+
+**Scenario C — Overspending**
+
+![Terminal showing two expenses and a negative remaining balance of -300](scenario-c-overspending.png)
