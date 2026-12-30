@@ -45,6 +45,10 @@ All three scenarios passed.
 - Arithmetic expansion, accumulators, and counters
 - Linux executable permissions and script execution
 
+### Code and test overview
+
+![Source code alongside the three successful terminal test runs](budget2-code-and-test-results.png)
+
 ### Terminal test evidence
 
 These screenshots are cropped from the original test runs to show the terminal output.
